@@ -3,7 +3,7 @@ Fundamentally, hueshift statically bundles and hosts a JavaScript application. T
 
 **hueshift does not require a configuration file to run**. Of course, it is [designed to be configurable](/harp-lab/hueshift/wiki/configuration) for your project needs.
 
-You only need to understand the core FEXT concepts to get started.
+You only need to understand the FEXT concepts that you intend to utilize to get started.
 
 ## FEXTs
 FEXTs interfaces can be separated into two types: statically bundled and dynamically called. Bundled interface implementations are included into the client application when building. These generally include all React components and Redux store functions. Dynamically called interfaces are typically called by the server application during runtime. The engine is notably a called interface.
