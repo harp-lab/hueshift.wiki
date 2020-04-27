@@ -1,4 +1,6 @@
 ### `build`
+`String`
+
 The client application build directory path.
 ```
 module.exports = {
@@ -10,6 +12,8 @@ module.exports = {
 ```
 
 ### `config`
+`String`
+
 The client application webpack configuration path.
 ```
 module.exports = {
