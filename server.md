@@ -1,7 +1,7 @@
 ### `hostname`
+`String` `Number`
 
 The server hostname binding.
-
 ```
 module.exports = {
   //...
@@ -12,6 +12,7 @@ module.exports = {
 ```
 
 ### `port`
+`Number`
 
 The server port binding.
 
