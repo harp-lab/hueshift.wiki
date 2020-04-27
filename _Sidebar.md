@@ -1,3 +1,4 @@
+* [Concepts](/harp-lab/hueshift/wiki/home)
 * [Configuration](/harp-lab/hueshift/wiki/configuration)
   * [engine](/harp-lab/hueshift/wiki/engine)
   * [fext](/harp-lab/hueshift/wiki/fext)
