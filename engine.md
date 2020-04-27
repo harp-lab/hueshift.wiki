@@ -1,5 +1,5 @@
 ### `store`
-`string`
+`String`
 
 The engine directory path.
 ```
