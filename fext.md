@@ -1,7 +1,7 @@
 ### `path`
+`string`
 
 The fext directory path.
-
 ```
 module.exports = {
   //...
@@ -12,9 +12,9 @@ module.exports = {
 ```
 
 ### `config`
+`string`
 
 The fext config path.
-
 ```
 module.exports = {
   //...
@@ -25,9 +25,9 @@ module.exports = {
 ```
 
 ### `layouts`
+`string`
 
 The layouts directory path.
-
 ```
 module.exports = {
   //...
@@ -38,11 +38,10 @@ module.exports = {
 ```
 
 ### `store`
-
 ### `store.hooks`
+`string`
 
 The store hooks directory path.
-
 ```
 module.exports = {
   //...
@@ -55,9 +54,9 @@ module.exports = {
 ```
 
 ### `store.reducers`
+`string`
 
 The store reducers path.
-
 ```
 module.exports = {
   //...
