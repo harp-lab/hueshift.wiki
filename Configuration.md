@@ -15,7 +15,7 @@ Usually your projects will need to extend the framework. You can create a `huesh
 ## Use different configuration file
 You can specify the configuration file via command line using the `--config` flag.
 
-*package.json*
+**package.json**
 ```
 "scripts": {
   "start": "hueshift --config hueshift.config.js"
