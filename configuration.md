@@ -1,0 +1,1 @@
+The hueshift configuration file can be specified with the cli argument `--config hueshift.config.js`.
