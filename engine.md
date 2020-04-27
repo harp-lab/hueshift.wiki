@@ -1,7 +1,7 @@
 ### `store`
+`string`
 
 The engine directory path.
-
 ```
 module.exports = {
   //...
