@@ -6,7 +6,13 @@ Fundamentally, hueshift statically bundles and hosts a JavaScript application. T
 You only need to understand the core FEXT concepts to get started.
 
 ## FEXTs
+FEXTs interfaces can be separated into two types: statically bundled and dynamically called. Bundled interface implementations are included into the client application when building. These generally include all React components and Redux store functions. Dynamically called interfaces are typically called by the server application during runtime. The engine is notably a called interface.
+
 ### Store Hooks/Reducers
+Redux store hooks are functions that are included during application bundling. Hooks are always called when their corresponding parent function is called. They typically are interlinked with application event handlers, such as those that involve application user interaction.
+
+Store reducers are more general purpose interfaces that are bundled with the application during build. Their implementation allow for fine-grained extension of the hueshift client application Redux store.
+
 ### Component Layouts
 ### Engine
 ### Configurations
