@@ -11,7 +11,7 @@ FEXTs interfaces can be separated into two types: statically bundled and dynamic
 ### Store Hooks/Reducers
 Redux store hooks are functions that are included during application bundling. Hooks are always called when their corresponding parent function is called. They typically are interlinked with application event handlers, such as those that involve application user interaction.
 
-Store reducers are more general purpose interfaces that are bundled with the application during build. Their implementation allow for fine-grained extension of the hueshift client application Redux store.
+Store reducers are more general purpose interfaces that are bundled with the application during build. Their implementation allows for fine-grained extension of the hueshift client application Redux store.
 
 ### Component Layouts
 ### Engine
