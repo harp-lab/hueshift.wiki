@@ -14,5 +14,10 @@ Redux store hooks are functions that are included during application bundling. H
 Store reducers are more general purpose interfaces that are bundled with the application during build. Their implementation allows for fine-grained extension of the hueshift client application Redux store.
 
 ### Component Layouts
+React component layouts provide custom application views. While there are no restrictions on their implementation, they should primarily aim to specify a composition of other components. There are no default component layouts and as such, all layouts must be implemented.
+
 ### Engine
+The analysis engine is executed by the server application on project processing. Both the runtime engine and command configuration must be provided. The server will pass a project input to the engine and store the output for client application retrieval. Analysis engine results are persistent.
+
 ### Configurations
+Several configuration options are provided to further extend or customize core hueshift functionality.
