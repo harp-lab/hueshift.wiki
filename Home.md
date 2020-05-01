@@ -14,10 +14,14 @@ Redux store hooks are functions that are included during application bundling. H
 Store reducers are more general purpose interfaces that are bundled with the application during build. Their implementation allows for fine-grained extension of the hueshift client application Redux store.
 
 ### Component Layouts
-React component layouts provide custom application views. While there are no restrictions on their implementation, they should primarily aim to specify a composition of other components. There are no default component layouts and as such, all layouts must be implemented.
+Hueshift component layouts are React components at their core. Like other React components, layouts are bundled during the client application build. They serve allow for direct modular customization of key client application views.
+
+Since layouts are React components, there are no strict implementation requirements. It may be a good idea to limit layouts to defining the application view composition, separating out the individual React components.
 
 ### Engine
-The analysis engine is executed by the server application on project processing. Both the runtime engine and command configuration must be provided. The server will pass a project input to the engine and store the output for client application retrieval. Analysis engine results are persistent.
+The hueshift analysis engine is executed during server application runtime. By providing the runtime executable and specifying the engine command, hueshift enables the modular integration of any analysis engine.
+
+Client end-user project inputs are passed to the server-side analysis engine on user requests for analysis processing. The analysis output is stored persistently by the server for client application retrieval and visualization.
 
 ### Configurations
-Several configuration options are provided to further extend or customize core hueshift functionality.
+hueshift handles the configuration of many utilities, such as webpack that bundles the client application. Specifying configurations will extend the default hueshift configuration, allowing for granular control and customization.
