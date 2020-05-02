@@ -1,9 +1,19 @@
-`nodeSelectHook(): action`
+## graph
+Hooks for the Graph component.
 
-`nodeUnselectHook(): action`
+### `cyNodeDataHook(<String> graphId): callback(<String> nodeId): <Object>`
+Called when the Graph component imports node data from the Redux store on component mount. The returned object from the generated callback is appended to each node data imported.
 
-`cyNodeDataHook(graphId): callback(nodeId): nodeData`
+### `nodeSelectHook(): <Redux.Action>`
+Called when node selected.
 
-`generateMetadataHook(projectId): action`
+### `nodeUnselectHook(): <Redux.Action>`
+Called when node unselected.
 
-`dataProcessHook(projectData): processedProjectData`
+## metadata
+### `generateMetadataHook(<String> projectId): <Redux.Action>`
+Called when project first loads and generates metadata.
+
+## process
+### `dataProcessHook(<Object> projectData): <Object>`
+Called when project data first received from server for additional data processing. The returned object replaces the project data.
