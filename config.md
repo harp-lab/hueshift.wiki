@@ -1,5 +1,7 @@
 fext.config.js
 
-`engine(inputPath, outputPath): {command, args}`
+### `engine(<String> inputPath, <String> outputPath): { <String> command, <Array<String>> args}`
+Specifies engine command line interface to pass input and output file paths. Returned object consists of command and arguments array.
 
-`theme`
+### `<Object> theme`
+Extends application theme
