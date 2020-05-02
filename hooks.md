@@ -1,3 +1,5 @@
+Hooks are tied with their corresponding functions. These hooks are available for implementation.
+
 ## graph
 Hooks for the Graph component.
 
