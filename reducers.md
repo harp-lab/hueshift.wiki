@@ -1,1 +1,1 @@
-asdf
+`metadataReducer(state = {}, action): state`
