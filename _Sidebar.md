@@ -4,3 +4,7 @@
   * [fext](/harp-lab/hueshift/wiki/fext)
   * [server](/harp-lab/hueshift/wiki/server)
   * [webpack](/harp-lab/hueshift/wiki/webpack)
+* [FEXTs](/harp-lab/hueshift/wiki/fexts)
+  * [layouts](/harp-lab/hueshift/wiki/layouts)
+  * [hooks](/harp-lab/hueshift/wiki/hooks)
+  * [reducers](/harp-lab/hueshift/wiki/reducers)
